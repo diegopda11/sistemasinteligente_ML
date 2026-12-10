@@ -1,5 +1,5 @@
 streamlit
 groq
-scikit-learn
+scikit-learn==1.9.1
 pandas
 joblib
